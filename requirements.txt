@@ -1,0 +1,4 @@
+flet
+plyer
+pyttsx3
+pywin32

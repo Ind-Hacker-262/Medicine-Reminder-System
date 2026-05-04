@@ -1,0 +1,18 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller / Flet build folders
+build/
+dist/
+*.spec
+
+# Database
+reminders.db
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
